@@ -70,13 +70,13 @@ class TourSeeder extends Seeder
                 'location' => 'Gunung Leuser National Park, Sumatra',
                 'price' => 170.00,
                 'overview' => 'Explore the lush rainforest, spot orangutans, elephants, and exotic birds, and camp under the stars.',
-                'thumbnail' => '/assets/images/rainforest.jpg',
-                'is_recommended' => false,
-                'is_highlighted' => false,
+                'thumbnail' => 'gunung-leuser.jpg',
+                'is_recommended' => true,
+                'is_highlighted' => true,
                 'categories' => ['Rainforest', 'Wildlife', 'Adventure'],
                 'includes' => ['Local guide', 'Meals', 'Camping gear', 'Entry fees'],
                 'highlights' => ['Jungle trekking', 'Wildlife observation'],
-                'images' => ['/assets/images/rainforest.jpg', '/assets/images/rainforest.jpg']
+                'images' => []
             ],
             [
                 'name' => 'Rainforest Trekking - Borneo',
@@ -85,13 +85,13 @@ class TourSeeder extends Seeder
                 'location' => 'Kalimantan, Borneo',
                 'price' => 250.00,
                 'overview' => 'Trek through untouched rainforest, observe orangutans, and immerse yourself in nature.',
-                'thumbnail' => '/assets/images/rainforest.jpg',
-                'is_recommended' => false,
+                'thumbnail' => 'borneo.jpg',
+                'is_recommended' => true,
                 'is_highlighted' => false,
                 'categories' => ['Rainforest', 'Wildlife', 'Trekking'],
                 'includes' => ['Jungle guide', 'Meals', 'Accommodation'],
                 'highlights' => ['Wildlife photography', 'River safari'],
-                'images' => ['/assets/images/rainforest.jpg', '/assets/images/rainforest.jpg']
+                'images' => []
             ],
             [
                 'name' => 'Wildlife Safari - Way Kambas',
@@ -100,13 +100,13 @@ class TourSeeder extends Seeder
                 'location' => 'Way Kambas, Sumatra',
                 'price' => 150.00,
                 'overview' => 'Spot Sumatran elephants, tigers, and rhinos in their natural habitat.',
-                'thumbnail' => '/assets/images/rainforest.jpg',
+                'thumbnail' => 'way-kambas.jpg',
                 'is_recommended' => false,
                 'is_highlighted' => false,
                 'categories' => ['Wildlife', 'Rainforest', 'Safari'],
                 'includes' => ['Wildlife guide', 'Meals', 'Safari transport'],
                 'highlights' => ['Jeep safari', 'Birdwatching'],
-                'images' => ['/assets/images/rainforest.jpg', '/assets/images/rainforest.jpg']
+                'images' => []
             ],
 
             // Savanna & Desert (5 Tours)
@@ -117,13 +117,13 @@ class TourSeeder extends Seeder
                 'location' => 'Baluran, East Java',
                 'price' => 120.00,
                 'overview' => 'Discover the "Little Africa in Java" with its diverse wildlife.',
-                'thumbnail' => '/assets/images/rainforest.jpg',
-                'is_recommended' => false,
-                'is_highlighted' => false,
+                'thumbnail' => 'baluran.jpg',
+                'is_recommended' => true,
+                'is_highlighted' => true,
                 'categories' => ['Savanna', 'Wildlife', 'Safari'],
                 'includes' => ['Jeep safari', 'Meals'],
                 'highlights' => ['Jeep safari', 'Sunrise at Bama Beach'],
-                'images' => ['/assets/images/rainforest.jpg', '/assets/images/rainforest.jpg']
+                'images' => []
             ],
             [
                 'name' => 'Desert Adventure - Mount Bromo',
@@ -132,13 +132,13 @@ class TourSeeder extends Seeder
                 'location' => 'Mount Bromo, East Java',
                 'price' => 100.00,
                 'overview' => 'Experience the dramatic desert landscape of Bromo, sunrise views, and a trek to the crater.',
-                'thumbnail' => '/assets/images/rainforest.jpg',
-                'is_recommended' => false,
-                'is_highlighted' => false,
+                'thumbnail' => 'bromo.jpg',
+                'is_recommended' => true,
+                'is_highlighted' => true,
                 'categories' => ['Desert', 'Adventure', 'Trekking'],
                 'includes' => ['Jeep transport', 'Accommodation'],
                 'highlights' => ['Sunrise at Penanjakan', 'Crater trekking'],
-                'images' => ['/assets/images/rainforest.jpg', '/assets/images/rainforest.jpg']
+                'images' => []
             ],
             [
                 'name' => 'Savanna Sunset - Sumba Island',
@@ -147,13 +147,13 @@ class TourSeeder extends Seeder
                 'location' => 'Sumba Island, Indonesia',
                 'price' => 200.00,
                 'overview' => 'Explore Sumba’s rolling hills, interact with local tribes, and enjoy scenic savannas.',
-                'thumbnail' => '/assets/images/rainforest.jpg',
+                'thumbnail' => 'savana-sunset.jpg',
                 'is_recommended' => false,
                 'is_highlighted' => false,
                 'categories' => ['Savanna', 'Culture', 'Adventure'],
                 'includes' => ['Cultural guide', 'Meals'],
                 'highlights' => ['Tribal village visit', 'Horse riding'],
-                'images' => ['/assets/images/rainforest.jpg', '/assets/images/rainforest.jpg']
+                'images' => []
             ],
             [
                 'name' => 'Desert Dunes - Merapi Sand Hills',
@@ -162,13 +162,13 @@ class TourSeeder extends Seeder
                 'location' => 'Yogyakarta, Indonesia',
                 'price' => 80.00,
                 'overview' => 'Ride off-road jeeps across volcanic sand dunes and witness stunning landscapes.',
-                'thumbnail' => '/assets/images/rainforest.jpg',
+                'thumbnail' => 'merapi.jpg',
                 'is_recommended' => false,
                 'is_highlighted' => false,
                 'categories' => ['Desert', 'Adventure'],
                 'includes' => ['Jeep tour', 'Guide'],
                 'highlights' => ['Sand dune adventure', 'Off-road driving'],
-                'images' => ['/assets/images/rainforest.jpg', '/assets/images/rainforest.jpg']
+                'images' => []
             ],
             [
                 'name' => 'Nomadic Desert Experience - Rote Island',
@@ -177,13 +177,13 @@ class TourSeeder extends Seeder
                 'location' => 'Rote Island, East Nusa Tenggara',
                 'price' => 230.00,
                 'overview' => 'Discover the untouched beauty of Rote Island’s sand dunes and grasslands.',
-                'thumbnail' => '/assets/images/rainforest.jpg',
+                'thumbnail' => 'rote.jpg',
                 'is_recommended' => false,
                 'is_highlighted' => false,
                 'categories' => ['Desert', 'Savanna', 'Adventure'],
                 'includes' => ['Camping gear', 'Local guide'],
                 'highlights' => ['Camping under the stars', 'Traditional weaving'],
-                'images' => ['/assets/images/rainforest.jpg', '/assets/images/rainforest.jpg']
+                'images' => []
             ],
 
             // Beach & Island (5 Tours)
@@ -194,13 +194,13 @@ class TourSeeder extends Seeder
                 'location' => 'Gili Islands, Lombok',
                 'price' => 300.00,
                 'overview' => 'Enjoy tropical island life with crystal-clear waters and vibrant coral reefs.',
-                'thumbnail' => '/assets/images/rainforest.jpg',
-                'is_recommended' => false,
+                'thumbnail' => 'gili-issland.jpg',
+                'is_recommended' => true,
                 'is_highlighted' => false,
                 'categories' => ['Island', 'Beach', 'Diving'],
                 'includes' => ['Boat transport', 'Snorkeling gear'],
                 'highlights' => ['Turtle snorkeling', 'Sunset beach'],
-                'images' => ['/assets/images/rainforest.jpg', '/assets/images/rainforest.jpg']
+                'images' => []
             ],
             [
                 'name' => 'Komodo Island Exploration',
@@ -209,13 +209,13 @@ class TourSeeder extends Seeder
                 'location' => 'Komodo National Park',
                 'price' => 450.00,
                 'overview' => 'Encounter the prehistoric Komodo dragons and snorkel in vibrant coral reefs.',
-                'thumbnail' => '/assets/images/rainforest.jpg',
-                'is_recommended' => false,
-                'is_highlighted' => false,
+                'thumbnail' => 'komodo.jpg',
+                'is_recommended' => true,
+                'is_highlighted' => true,
                 'categories' => ['Island', 'Wildlife', 'Beach'],
                 'includes' => ['Park entry fees', 'Boat transport'],
                 'highlights' => ['Komodo dragon encounter', 'Pink beach'],
-                'images' => ['/assets/images/rainforest.jpg', '/assets/images/rainforest.jpg']
+                'images' => []
             ],
             [
                 'name' => 'Raja Ampat Diving Expedition',
@@ -224,15 +224,14 @@ class TourSeeder extends Seeder
                 'location' => 'Raja Ampat, West Papua',
                 'price' => 750.00,
                 'overview' => 'Explore pristine coral reefs, encounter manta rays, and immerse yourself in the untouched beauty of Raja Ampat.',
-                'thumbnail' => '/assets/images/rainforest.jpg',
-                'is_recommended' => false,
-                'is_highlighted' => false,
+                'thumbnail' => 'raja-ampat.jpg',
+                'is_recommended' => true,
+                'is_highlighted' => true,
                 'categories' => ['Island', 'Beach', 'Diving'],
                 'includes' => ['Diving gear', 'Boat transport', 'Accommodation'],
                 'highlights' => ['Scuba diving', 'Snorkeling with manta rays'],
-                'images' => ['/assets/images/rainforest.jpg', '/assets/images/rainforest.jpg']
+                'images' => []
             ],
-
             [
                 'name' => 'Bali Hidden Beach Retreat',
                 'headline' => 'Escape to Bali’s most secluded and serene beaches',
@@ -240,15 +239,14 @@ class TourSeeder extends Seeder
                 'location' => 'Uluwatu, Bali',
                 'price' => 280.00,
                 'overview' => 'Relax on hidden white-sand beaches, explore sea caves, and enjoy the stunning sunset views of Uluwatu.',
-                'thumbnail' => '/assets/images/rainforest.jpg',
-                'is_recommended' => false,
+                'thumbnail' => 'bali.jpg',
+                'is_recommended' => true,
                 'is_highlighted' => false,
                 'categories' => ['Beach', 'Island', 'Luxury'],
                 'includes' => ['Beachfront villa', 'Private transport'],
                 'highlights' => ['Hidden beaches', 'Luxury villa stay'],
-                'images' => ['/assets/images/rainforest.jpg', '/assets/images/rainforest.jpg']
+                'images' => []
             ],
-
             [
                 'name' => 'Weh Island Snorkeling Getaway',
                 'headline' => 'Snorkel in the untouched reefs of Weh Island',
@@ -256,33 +254,27 @@ class TourSeeder extends Seeder
                 'location' => 'Weh Island, Aceh',
                 'price' => 320.00,
                 'overview' => 'Experience vibrant marine life, crystal-clear waters, and a peaceful island escape in Weh Island.',
-                'thumbnail' => '/assets/images/rainforest.jpg',
-                'is_recommended' => false,
+                'thumbnail' => 'weh-island.jpg',
+                'is_recommended' => true,
                 'is_highlighted' => false,
                 'categories' => ['Island', 'Beach', 'Snorkeling'],
                 'includes' => ['Snorkeling tour', 'Local guide', 'Meals'],
                 'highlights' => ['Snorkeling adventure', 'Sunset at Iboih Beach'],
-                'images' => ['/assets/images/rainforest.jpg', '/assets/images/rainforest.jpg']
+                'images' => []
             ],
-
         ];
-
-
-
 
         foreach ($tours as $tour) {
             $tourId = Str::uuid();
 
-            // Handle thumbnail
-            $thumbnailPath = $tour['thumbnail'];
-            if (Str::startsWith($thumbnailPath, '/assets/')) {
-                $sourcePath = public_path(ltrim($thumbnailPath, '/'));
-                if (File::exists($sourcePath)) {
-                    $filename = basename($sourcePath);
-                    $newPath = 'tour-thumbnails/' . Str::random(10) . '_' . $filename;
-                    Storage::disk('public')->put($newPath, File::get($sourcePath));
-                    $thumbnailPath = $newPath;
-                }
+            // Handle thumbnail from external assets folder
+            $thumbnailPath = null;
+            $sourcePath = base_path('../assets/' . $tour['thumbnail']);
+            if (File::exists($sourcePath)) {
+                $filename = basename($sourcePath);
+                $newPath = 'tour-thumbnails/' . Str::random(10) . '_' . $filename;
+                Storage::disk('public')->put($newPath, File::get($sourcePath));
+                $thumbnailPath = $newPath;
             }
 
             DB::table('tours')->insert([
@@ -294,6 +286,10 @@ class TourSeeder extends Seeder
                 'price' => $tour['price'],
                 'overview' => $tour['overview'],
                 'thumbnail' => $thumbnailPath,
+                'is_recommended' => $tour['is_recommended'],
+                'is_highlighted' => $tour['is_highlighted'],
+                'created_at' => now(),
+                'updated_at' => now(),
             ]);
 
             foreach ($tour['categories'] as $categoryName) {
@@ -316,25 +312,6 @@ class TourSeeder extends Seeder
                     'id' => Str::uuid(),
                     'tour_id' => $tourId,
                     'highlight_item' => $highlight,
-                ]);
-            }
-
-            foreach ($tour['images'] as $imageUrl) {
-                $imagePath = $imageUrl;
-                if (Str::startsWith($imagePath, '/assets/')) {
-                    $sourcePath = public_path(ltrim($imagePath, '/'));
-                    if (File::exists($sourcePath)) {
-                        $filename = basename($sourcePath);
-                        $newPath = 'tour-images/' . Str::random(10) . '_' . $filename;
-                        Storage::disk('public')->put($newPath, File::get($sourcePath));
-                        $imagePath = $newPath;
-                    }
-                }
-
-                DB::table('tour_images')->insert([
-                    'id' => Str::uuid(),
-                    'tour_id' => $tourId,
-                    'image_url' => $imagePath,
                 ]);
             }
         }

@@ -25,7 +25,7 @@ const Navbar = () => {
                     />
                 </div>
                 <span className="text-base md:text-xl lg:text-2xl  uppercase font-grotesk">
-                    DREDGE
+                    Voyara
                 </span>
             </div>
             <nav className="hidden sm:flex bg-black/20 py-2 backdrop-blur-lg h-12 px-6 rounded-3xl items-center space-x-4 text-xs lg:text-sm">

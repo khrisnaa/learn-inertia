@@ -15,12 +15,12 @@ class ContactSeeder extends Seeder
     {
         DB::table('contacts')->insert([
             'id' => Str::uuid(),
-            'company_name' => 'Dredge Adventure & Travel',
+            'company_name' => 'Voyara Adventure & Travel',
             'city' => 'Denpasar',
             'country' => 'Indonesia',
             'address' => 'Jl. Bypass Ngurah Rai No. 123, Sanur, Denpasar Selatan, Bali 80228',
             'phone' => '+62 812 3456 7890',
-            'email' => 'hello@dredge-adventure.com',
+            'email' => 'hello@voyara-adventure.com',
             'created_at' => now(),
             'updated_at' => now(),
         ]);
